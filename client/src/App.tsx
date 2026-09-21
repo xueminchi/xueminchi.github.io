@@ -23,8 +23,10 @@ function App() {
               <Switch>
                 <Route path="/" component={Home} />
                 <Route path="/research" component={Research} />
+                <Route path="/research/" component={Research} />
                 <Route path="/blog/:id" component={BlogPost} />
                 <Route path="/blog" component={Blog} />
+                <Route path="/blog/" component={Blog} />
                 <Route component={NotFound} />
               </Switch>
             </main>

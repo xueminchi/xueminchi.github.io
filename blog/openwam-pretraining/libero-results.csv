@@ -1,0 +1,181 @@
+arm,route,benchmark,breakdown,group,successes,trials,success_pct
+R0,No embodied pretraining,LIBERO,aggregate,all,1877,2000,93.85000000
+R0,No embodied pretraining,LIBERO-PLUS,aggregate,all,3796,10030,37.84646062
+R0,No embodied pretraining,LIBERO,suite,libero_spatial,484,500,96.80000000
+R0,No embodied pretraining,LIBERO,suite,libero_object,470,500,94.00000000
+R0,No embodied pretraining,LIBERO,suite,libero_goal,464,500,92.80000000
+R0,No embodied pretraining,LIBERO,suite,libero_10,459,500,91.80000000
+R0,No embodied pretraining,LIBERO-PLUS,suite,libero_spatial,1060,2402,44.12989176
+R0,No embodied pretraining,LIBERO-PLUS,suite,libero_object,1269,2518,50.39714059
+R0,No embodied pretraining,LIBERO-PLUS,suite,libero_goal,440,2591,16.98186029
+R0,No embodied pretraining,LIBERO-PLUS,suite,libero_10,1027,2519,40.77014688
+R0,No embodied pretraining,LIBERO-PLUS,category,Objects Layout,760,1525,49.83606557
+R0,No embodied pretraining,LIBERO-PLUS,category,Camera Viewpoints,16,1599,1.00062539
+R0,No embodied pretraining,LIBERO-PLUS,category,Robot Initial States,749,1550,48.32258065
+R0,No embodied pretraining,LIBERO-PLUS,category,Language Instructions,969,1537,63.04489265
+R0,No embodied pretraining,LIBERO-PLUS,category,Light Conditions,759,1142,66.46234676
+R0,No embodied pretraining,LIBERO-PLUS,category,Background Textures,350,1076,32.52788104
+R0,No embodied pretraining,LIBERO-PLUS,category,Sensor Noise,193,1601,12.05496565
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_spatial/Objects Layout,258,385,67.01298701
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_spatial/Camera Viewpoints,3,376,0.79787234
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_spatial/Robot Initial States,183,350,52.28571429
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_spatial/Language Instructions,251,390,64.35897436
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_spatial/Light Conditions,227,292,77.73972603
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_spatial/Background Textures,103,258,39.92248062
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_spatial/Sensor Noise,35,351,9.97150997
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_object/Objects Layout,228,403,56.57568238
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_object/Camera Viewpoints,3,396,0.75757576
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_object/Robot Initial States,288,398,72.36180905
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_object/Language Instructions,320,354,90.39548023
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_object/Light Conditions,237,297,79.79797980
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_object/Background Textures,120,248,48.38709677
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_object/Sensor Noise,73,422,17.29857820
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_goal/Objects Layout,97,425,22.82352941
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_goal/Camera Viewpoints,6,408,1.47058824
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_goal/Robot Initial States,54,409,13.20293399
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_goal/Language Instructions,124,410,30.24390244
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_goal/Light Conditions,110,279,39.42652330
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_goal/Background Textures,43,281,15.30249110
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_goal/Sensor Noise,6,379,1.58311346
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_10/Objects Layout,177,312,56.73076923
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_10/Camera Viewpoints,4,419,0.95465394
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_10/Robot Initial States,224,393,56.99745547
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_10/Language Instructions,274,383,71.54046997
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_10/Light Conditions,185,274,67.51824818
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_10/Background Textures,84,289,29.06574394
+R0,No embodied pretraining,LIBERO-PLUS,suite/category,libero_10/Sensor Noise,79,449,17.59465479
+R1,Robot only,LIBERO,aggregate,all,1893,2000,94.65000000
+R1,Robot only,LIBERO-PLUS,aggregate,all,4166,10030,41.53539382
+R1,Robot only,LIBERO,suite,libero_spatial,477,500,95.40000000
+R1,Robot only,LIBERO,suite,libero_object,481,500,96.20000000
+R1,Robot only,LIBERO,suite,libero_goal,478,500,95.60000000
+R1,Robot only,LIBERO,suite,libero_10,457,500,91.40000000
+R1,Robot only,LIBERO-PLUS,suite,libero_spatial,1206,2402,50.20815987
+R1,Robot only,LIBERO-PLUS,suite,libero_object,1314,2518,52.18427323
+R1,Robot only,LIBERO-PLUS,suite,libero_goal,620,2591,23.92898495
+R1,Robot only,LIBERO-PLUS,suite,libero_10,1026,2519,40.73044859
+R1,Robot only,LIBERO-PLUS,category,Objects Layout,809,1525,53.04918033
+R1,Robot only,LIBERO-PLUS,category,Camera Viewpoints,17,1599,1.06316448
+R1,Robot only,LIBERO-PLUS,category,Robot Initial States,739,1550,47.67741935
+R1,Robot only,LIBERO-PLUS,category,Language Instructions,1055,1537,68.64020820
+R1,Robot only,LIBERO-PLUS,category,Light Conditions,883,1142,77.32049037
+R1,Robot only,LIBERO-PLUS,category,Background Textures,459,1076,42.65799257
+R1,Robot only,LIBERO-PLUS,category,Sensor Noise,204,1601,12.74203623
+R1,Robot only,LIBERO-PLUS,suite/category,libero_spatial/Objects Layout,266,385,69.09090909
+R1,Robot only,LIBERO-PLUS,suite/category,libero_spatial/Camera Viewpoints,7,376,1.86170213
+R1,Robot only,LIBERO-PLUS,suite/category,libero_spatial/Robot Initial States,180,350,51.42857143
+R1,Robot only,LIBERO-PLUS,suite/category,libero_spatial/Language Instructions,292,390,74.87179487
+R1,Robot only,LIBERO-PLUS,suite/category,libero_spatial/Light Conditions,280,292,95.89041096
+R1,Robot only,LIBERO-PLUS,suite/category,libero_spatial/Background Textures,132,258,51.16279070
+R1,Robot only,LIBERO-PLUS,suite/category,libero_spatial/Sensor Noise,49,351,13.96011396
+R1,Robot only,LIBERO-PLUS,suite/category,libero_object/Objects Layout,226,403,56.07940447
+R1,Robot only,LIBERO-PLUS,suite/category,libero_object/Camera Viewpoints,3,396,0.75757576
+R1,Robot only,LIBERO-PLUS,suite/category,libero_object/Robot Initial States,283,398,71.10552764
+R1,Robot only,LIBERO-PLUS,suite/category,libero_object/Language Instructions,317,354,89.54802260
+R1,Robot only,LIBERO-PLUS,suite/category,libero_object/Light Conditions,257,297,86.53198653
+R1,Robot only,LIBERO-PLUS,suite/category,libero_object/Background Textures,159,248,64.11290323
+R1,Robot only,LIBERO-PLUS,suite/category,libero_object/Sensor Noise,69,422,16.35071090
+R1,Robot only,LIBERO-PLUS,suite/category,libero_goal/Objects Layout,124,425,29.17647059
+R1,Robot only,LIBERO-PLUS,suite/category,libero_goal/Camera Viewpoints,2,408,0.49019608
+R1,Robot only,LIBERO-PLUS,suite/category,libero_goal/Robot Initial States,81,409,19.80440098
+R1,Robot only,LIBERO-PLUS,suite/category,libero_goal/Language Instructions,163,410,39.75609756
+R1,Robot only,LIBERO-PLUS,suite/category,libero_goal/Light Conditions,157,279,56.27240143
+R1,Robot only,LIBERO-PLUS,suite/category,libero_goal/Background Textures,86,281,30.60498221
+R1,Robot only,LIBERO-PLUS,suite/category,libero_goal/Sensor Noise,7,379,1.84696570
+R1,Robot only,LIBERO-PLUS,suite/category,libero_10/Objects Layout,193,312,61.85897436
+R1,Robot only,LIBERO-PLUS,suite/category,libero_10/Camera Viewpoints,5,419,1.19331742
+R1,Robot only,LIBERO-PLUS,suite/category,libero_10/Robot Initial States,195,393,49.61832061
+R1,Robot only,LIBERO-PLUS,suite/category,libero_10/Language Instructions,283,383,73.89033943
+R1,Robot only,LIBERO-PLUS,suite/category,libero_10/Light Conditions,189,274,68.97810219
+R1,Robot only,LIBERO-PLUS,suite/category,libero_10/Background Textures,82,289,28.37370242
+R1,Robot only,LIBERO-PLUS,suite/category,libero_10/Sensor Noise,79,449,17.59465479
+R2,Ego then robot,LIBERO,aggregate,all,1894,2000,94.70000000
+R2,Ego then robot,LIBERO-PLUS,aggregate,all,4225,10030,42.12362911
+R2,Ego then robot,LIBERO,suite,libero_spatial,477,500,95.40000000
+R2,Ego then robot,LIBERO,suite,libero_object,490,500,98.00000000
+R2,Ego then robot,LIBERO,suite,libero_goal,469,500,93.80000000
+R2,Ego then robot,LIBERO,suite,libero_10,458,500,91.60000000
+R2,Ego then robot,LIBERO-PLUS,suite,libero_spatial,1183,2402,49.25062448
+R2,Ego then robot,LIBERO-PLUS,suite,libero_object,1211,2518,48.09372518
+R2,Ego then robot,LIBERO-PLUS,suite,libero_goal,719,2591,27.74990351
+R2,Ego then robot,LIBERO-PLUS,suite,libero_10,1112,2519,44.14450179
+R2,Ego then robot,LIBERO-PLUS,category,Objects Layout,805,1525,52.78688525
+R2,Ego then robot,LIBERO-PLUS,category,Camera Viewpoints,21,1599,1.31332083
+R2,Ego then robot,LIBERO-PLUS,category,Robot Initial States,748,1550,48.25806452
+R2,Ego then robot,LIBERO-PLUS,category,Language Instructions,1036,1537,67.40403383
+R2,Ego then robot,LIBERO-PLUS,category,Light Conditions,844,1142,73.90542907
+R2,Ego then robot,LIBERO-PLUS,category,Background Textures,493,1076,45.81784387
+R2,Ego then robot,LIBERO-PLUS,category,Sensor Noise,278,1601,17.36414741
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_spatial/Objects Layout,284,385,73.76623377
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_spatial/Camera Viewpoints,6,376,1.59574468
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_spatial/Robot Initial States,175,350,50.00000000
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_spatial/Language Instructions,282,390,72.30769231
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_spatial/Light Conditions,252,292,86.30136986
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_spatial/Background Textures,129,258,50.00000000
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_spatial/Sensor Noise,55,351,15.66951567
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_object/Objects Layout,213,403,52.85359801
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_object/Camera Viewpoints,3,396,0.75757576
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_object/Robot Initial States,238,398,59.79899497
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_object/Language Instructions,280,354,79.09604520
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_object/Light Conditions,219,297,73.73737374
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_object/Background Textures,166,248,66.93548387
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_object/Sensor Noise,92,422,21.80094787
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_goal/Objects Layout,123,425,28.94117647
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_goal/Camera Viewpoints,4,408,0.98039216
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_goal/Robot Initial States,92,409,22.49388753
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_goal/Language Instructions,207,410,50.48780488
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_goal/Light Conditions,187,279,67.02508961
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_goal/Background Textures,83,281,29.53736655
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_goal/Sensor Noise,23,379,6.06860158
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_10/Objects Layout,185,312,59.29487179
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_10/Camera Viewpoints,8,419,1.90930788
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_10/Robot Initial States,243,393,61.83206107
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_10/Language Instructions,267,383,69.71279373
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_10/Light Conditions,186,274,67.88321168
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_10/Background Textures,115,289,39.79238754
+R2,Ego then robot,LIBERO-PLUS,suite/category,libero_10/Sensor Noise,108,449,24.05345212
+R3,Ego + robot jointly,LIBERO,aggregate,all,1860,2000,93.00000000
+R3,Ego + robot jointly,LIBERO-PLUS,aggregate,all,3610,10030,35.99202393
+R3,Ego + robot jointly,LIBERO,suite,libero_spatial,478,500,95.60000000
+R3,Ego + robot jointly,LIBERO,suite,libero_object,469,500,93.80000000
+R3,Ego + robot jointly,LIBERO,suite,libero_goal,467,500,93.40000000
+R3,Ego + robot jointly,LIBERO,suite,libero_10,446,500,89.20000000
+R3,Ego + robot jointly,LIBERO-PLUS,suite,libero_spatial,1130,2402,47.04412989
+R3,Ego + robot jointly,LIBERO-PLUS,suite,libero_object,1033,2518,41.02462272
+R3,Ego + robot jointly,LIBERO-PLUS,suite,libero_goal,538,2591,20.76418371
+R3,Ego + robot jointly,LIBERO-PLUS,suite,libero_10,909,2519,36.08574831
+R3,Ego + robot jointly,LIBERO-PLUS,category,Objects Layout,715,1525,46.88524590
+R3,Ego + robot jointly,LIBERO-PLUS,category,Camera Viewpoints,11,1599,0.68792996
+R3,Ego + robot jointly,LIBERO-PLUS,category,Robot Initial States,640,1550,41.29032258
+R3,Ego + robot jointly,LIBERO-PLUS,category,Language Instructions,934,1537,60.76772934
+R3,Ego + robot jointly,LIBERO-PLUS,category,Light Conditions,770,1142,67.42556918
+R3,Ego + robot jointly,LIBERO-PLUS,category,Background Textures,334,1076,31.04089219
+R3,Ego + robot jointly,LIBERO-PLUS,category,Sensor Noise,206,1601,12.86695815
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_spatial/Objects Layout,255,385,66.23376623
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_spatial/Camera Viewpoints,5,376,1.32978723
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_spatial/Robot Initial States,179,350,51.14285714
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_spatial/Language Instructions,270,390,69.23076923
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_spatial/Light Conditions,238,292,81.50684932
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_spatial/Background Textures,126,258,48.83720930
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_spatial/Sensor Noise,57,351,16.23931624
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_object/Objects Layout,197,403,48.88337469
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_object/Camera Viewpoints,0,396,0.00000000
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_object/Robot Initial States,194,398,48.74371859
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_object/Language Instructions,276,354,77.96610169
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_object/Light Conditions,213,297,71.71717172
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_object/Background Textures,86,248,34.67741935
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_object/Sensor Noise,67,422,15.87677725
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_goal/Objects Layout,120,425,28.23529412
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_goal/Camera Viewpoints,2,408,0.49019608
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_goal/Robot Initial States,67,409,16.38141809
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_goal/Language Instructions,133,410,32.43902439
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_goal/Light Conditions,150,279,53.76344086
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_goal/Background Textures,64,281,22.77580071
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_goal/Sensor Noise,2,379,0.52770449
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_10/Objects Layout,143,312,45.83333333
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_10/Camera Viewpoints,4,419,0.95465394
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_10/Robot Initial States,200,393,50.89058524
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_10/Language Instructions,255,383,66.57963446
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_10/Light Conditions,169,274,61.67883212
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_10/Background Textures,58,289,20.06920415
+R3,Ego + robot jointly,LIBERO-PLUS,suite/category,libero_10/Sensor Noise,80,449,17.81737194

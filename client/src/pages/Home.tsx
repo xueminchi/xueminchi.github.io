@@ -1,11 +1,12 @@
 import { Link } from 'wouter';
+import articles from '../data/articles.json';
 
 export default function Home() {
   return (
     <div className="container" style={{ paddingTop: '64px', paddingBottom: '64px' }}>
       {/* Hero Section */}
       <section style={{ marginBottom: '64px' }}>
-        <div style={{ display: 'flex', flexDirection: 'row', gap: '48px', alignItems: 'flex-start' }}>
+        <div className="home-intro" style={{ display: 'flex', flexDirection: 'row', gap: '48px', alignItems: 'flex-start' }}>
         {/* Avatar */}
         <img 
           src="/avatar.jpg" 
@@ -102,6 +103,19 @@ export default function Home() {
             </div>
           </div>
         </div>
+      </section>
+
+      <section className="research-notes" aria-labelledby="notes-title" style={{ maxWidth: '880px', marginBottom: '48px', borderTop: '1px solid #d5d8dd', paddingTop: '32px' }}>
+        <h2 id="notes-title" style={{ fontSize: '24px', fontWeight: 400, marginBottom: '12px' }}>Research notes</h2>
+        <p style={{ fontSize: '15px', color: '#58616c', lineHeight: 1.7, marginBottom: '28px' }}>Experiments and engineering decisions behind world–action models and robot learning.</p>
+        {['openwam-pretraining', 'asynchronous-vla-control', 'robot-data-pipeline'].map(id => {
+          const post = articles.find(article => article.id === id)!;
+          return <article key={id} style={{ marginBottom: '26px' }}>
+            <h3 style={{ fontSize: '19px', fontWeight: 400, marginBottom: '8px', lineHeight: 1.4 }}><a href={post.link}>{post.title}</a></h3>
+            <p style={{ fontSize: '14px', color: '#58616c', lineHeight: 1.7, margin: 0 }}>{post.excerpt}</p>
+          </article>;
+        })}
+        <a href="/blog/" style={{ fontSize: '15px', color: '#245c8a' }}>Browse all {articles.length} articles →</a>
       </section>
 
       {/* Quick Links Section - Text Only */}

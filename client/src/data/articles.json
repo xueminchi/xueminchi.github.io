@@ -1,0 +1,93 @@
+[
+  {
+    "id": "openwam-pretraining",
+    "title": "What should world–action pretraining transfer?",
+    "excerpt": "What transfers from embodied pretraining? Four routes tested on RoboTwin, LIBERO and seven LIBERO-PLUS OOD perturbations.",
+    "group": "OpenWAM studies",
+    "link": "/blog/openwam-pretraining/"
+  },
+  {
+    "id": "openwam-architecture",
+    "title": "How should a world model talk to an action model?",
+    "excerpt": "OpenWAM: separating action capacity from video prediction, while keeping the right information paths between them.",
+    "group": "OpenWAM studies",
+    "link": "/blog/openwam-architecture/"
+  },
+  {
+    "id": "openwam-visual-representation",
+    "title": "Must a world–action model learn in VAE latents?",
+    "excerpt": "If features are good for visual understanding, why can they be poor targets for learning a robot policy?",
+    "group": "OpenWAM studies",
+    "link": "/blog/openwam-visual-representation/"
+  },
+  {
+    "id": "openwam-inference-acceleration",
+    "title": "Making a modular world–action model fast.",
+    "excerpt": "Separate what should run faster, what need not run again, and what the controller never needed.",
+    "group": "OpenWAM studies",
+    "link": "/blog/openwam-inference-acceleration/"
+  },
+  {
+    "id": "asynchronous-vla-control",
+    "title": "Asynchronous Control",
+    "excerpt": "A comparative study of inference-time RTC and latency-aware training with VLASH",
+    "group": "Robot policies & systems",
+    "link": "/blog/asynchronous-vla-control/"
+  },
+  {
+    "id": "memory-for-robot-policies",
+    "title": "Memory for Robot Policies",
+    "excerpt": "Compressing history without losing sight of the present",
+    "group": "Robot policies & systems",
+    "link": "/blog/memory-for-robot-policies/"
+  },
+  {
+    "id": "diagnosing-robot-policies",
+    "title": "Beyond Attention Maps",
+    "excerpt": "Diagnosing information use in VLA and world–action policies",
+    "group": "Robot policies & systems",
+    "link": "/blog/diagnosing-robot-policies/"
+  },
+  {
+    "id": "vlm-to-action-architectures",
+    "title": "From VLM Features to Robot Actions",
+    "excerpt": "Compact pooled conditioning or deep joint attention?",
+    "group": "Robot policies & systems",
+    "link": "/blog/vlm-to-action-architectures/"
+  },
+  {
+    "id": "pi05-training-acceleration",
+    "title": "Practical π0.5 Training Acceleration",
+    "excerpt": "torch.compile, fused AdamW, and an 80K-step run on A800 GPUs",
+    "group": "Robot policies & systems",
+    "link": "/blog/pi05-training-acceleration/"
+  },
+  {
+    "id": "robot-training-systems",
+    "title": "Where Robot Training Slows Down",
+    "excerpt": "Video-data locality, communication topology, and recovery that resumes the right samples.",
+    "group": "Robot policies & systems",
+    "link": "/blog/robot-training-systems/"
+  },
+  {
+    "id": "robot-data-pipeline",
+    "title": "From Robot Recordings to Training Samples",
+    "excerpt": "Designing the data interface between robot collection and policy learning.",
+    "group": "Robot policies & systems",
+    "link": "/blog/robot-data-pipeline/"
+  },
+  {
+    "id": "vla-wam-benchmark",
+    "title": "VLA / WAM Benchmark Reference",
+    "excerpt": "An interactive research map of robot policy evaluation, real-world benchmarks, simulation proxies and world–action models.",
+    "group": "Benchmarks & experiments",
+    "link": "/blog/vla-wam-benchmark/"
+  },
+  {
+    "id": "robot-manipulation-showcase",
+    "title": "Robot manipulation in practice.",
+    "excerpt": "Trajectories, simulation scenes, and experiments on hardware.",
+    "group": "Benchmarks & experiments",
+    "link": "/blog/robot-manipulation-showcase/"
+  }
+]

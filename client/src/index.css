@@ -225,3 +225,10 @@
 ::-webkit-scrollbar-thumb:hover {
   background-color: rgb(80 80 80);
 }
+
+/* Public research notes share the static article palette. */
+.research-notes a { text-underline-offset: 4px; }
+.research-notes h3 a { color: #1c1f23; text-decoration: none; }
+.research-notes a:hover { color: #245c8a; text-decoration: underline; }
+.research-notes a:focus-visible { outline: 3px solid #245c8a; outline-offset: 4px; }
+@media (max-width: 620px) { .home-intro { flex-wrap: wrap; } }
