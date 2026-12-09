@@ -1,107 +1,57 @@
 import { Link, useLocation } from 'wouter';
+import { Moon, Sun } from 'lucide-react';
+import { useTheme } from '@/contexts/ThemeContext';
 
 const Navigation = () => {
   const [location] = useLocation();
+  const { theme, toggleTheme } = useTheme();
 
-  const isActive = (path: string) => location === path;
+  const isHome = location === '/';
+  const isResearch = location === '/research' || location.startsWith('/research/');
+  const isBlog = location === '/blog' || location.startsWith('/blog/');
 
   return (
-    <nav style={{ backgroundColor: 'rgb(245 245 245)', borderBottom: '1px solid rgb(200 200 200)' }} className="sticky top-0 z-50">
-      <div className="container flex items-center justify-between" style={{ height: '60px' }}>
-        <Link href="/">
-          <span style={{ fontSize: '16px', fontWeight: '400', textDecoration: 'none', color: 'rgb(0 0 0)', cursor: 'pointer' }}>
-            Xuemin Chi
-          </span>
+    <nav className="site-nav" aria-label="Main navigation">
+      <div className="container site-nav-inner">
+        <Link href="/" className="site-brand">
+          Xuemin Chi
         </Link>
-        
-        <div style={{ display: 'flex', gap: '12px' }}>
-          <Link href="/">
-            <span 
-              className="nav-link"
-              style={isActive('/') ? { 
-                backgroundColor: 'rgb(236 72 153)', 
-                borderColor: 'rgb(236 72 153)', 
-                color: 'white',
-                display: 'inline-block',
-                padding: '4px 12px',
-                fontSize: '12px',
-                fontWeight: '400',
-                border: '1px solid rgb(236 72 153)',
-                borderRadius: '2px',
-                cursor: 'pointer',
-                transition: 'all 0.2s'
-              } : {
-                display: 'inline-block',
-                padding: '4px 12px',
-                fontSize: '12px',
-                fontWeight: '400',
-                border: '1px solid rgb(0 0 0)',
-                borderRadius: '2px',
-                cursor: 'pointer',
-                transition: 'all 0.2s'
-              }}
-            >
-              Home
-            </span>
+
+        <div className="nav-group">
+          <Link
+            href="/"
+            className={`nav-pill${isHome ? ' active' : ''}`}
+            aria-current={isHome ? 'page' : undefined}
+          >
+            Home
           </Link>
-          <Link href="/research">
-            <span 
-              className="nav-link"
-              style={isActive('/research') ? { 
-                backgroundColor: 'rgb(59 130 246)', 
-                borderColor: 'rgb(59 130 246)', 
-                color: 'white',
-                display: 'inline-block',
-                padding: '4px 12px',
-                fontSize: '12px',
-                fontWeight: '400',
-                border: '1px solid rgb(59 130 246)',
-                borderRadius: '2px',
-                cursor: 'pointer',
-                transition: 'all 0.2s'
-              } : {
-                display: 'inline-block',
-                padding: '4px 12px',
-                fontSize: '12px',
-                fontWeight: '400',
-                border: '1px solid rgb(0 0 0)',
-                borderRadius: '2px',
-                cursor: 'pointer',
-                transition: 'all 0.2s'
-              }}
-            >
-              Research
-            </span>
+          <Link
+            href="/research"
+            className={`nav-pill${isResearch ? ' active' : ''}`}
+            aria-current={isResearch ? 'page' : undefined}
+          >
+            Research
           </Link>
-          <Link href="/blog">
-            <span 
-              className="nav-link"
-              style={isActive('/blog') ? { 
-                backgroundColor: 'rgb(234 88 12)', 
-                borderColor: 'rgb(234 88 12)', 
-                color: 'white',
-                display: 'inline-block',
-                padding: '4px 12px',
-                fontSize: '12px',
-                fontWeight: '400',
-                border: '1px solid rgb(234 88 12)',
-                borderRadius: '2px',
-                cursor: 'pointer',
-                transition: 'all 0.2s'
-              } : {
-                display: 'inline-block',
-                padding: '4px 12px',
-                fontSize: '12px',
-                fontWeight: '400',
-                border: '1px solid rgb(0 0 0)',
-                borderRadius: '2px',
-                cursor: 'pointer',
-                transition: 'all 0.2s'
-              }}
-            >
-              Blog
-            </span>
+          <Link
+            href="/blog"
+            className={`nav-pill${isBlog ? ' active' : ''}`}
+            aria-current={isBlog ? 'page' : undefined}
+          >
+            Blog
           </Link>
+
+          {toggleTheme && (
+            <button
+              type="button"
+              onClick={toggleTheme}
+              className="theme-toggle"
+              aria-label={theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'}
+              title={theme === 'dark' ? 'Switch to warm light theme' : 'Switch to dark theme'}
+            >
+              {theme === 'dark' ? <Sun size={14} /> : <Moon size={14} />}
+              <span>{theme === 'dark' ? 'Light' : 'Dark'}</span>
+            </button>
+          )}
         </div>
       </div>
     </nav>

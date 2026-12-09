@@ -14,10 +14,10 @@ import { Route, Switch } from 'wouter';
 function App() {
   return (
     <ErrorBoundary>
-      <ThemeProvider defaultTheme="light">
+      <ThemeProvider defaultTheme="light" switchable>
         <TooltipProvider>
           <Toaster />
-          <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', backgroundColor: 'rgb(245 245 245)', color: 'rgb(0 0 0)' }}>
+          <div className="site-shell">
             <Navigation />
             <main style={{ flex: 1 }}>
               <Switch>

@@ -7,9 +7,6 @@ const blogPostsData: Record<string, any> = {
     date: "2024-11-05",
     excerpt: "A brief excerpt or summary of your blog post. This gives readers a preview of what to expect.",
     paperLink: "https://arxiv.org",
-    // 可以在content中使用特殊标记来插入媒体文件
-    // [GIF:/path/to/image.gif] - 插入GIF动图
-    // [VIDEO:/path/to/video.mp4] - 插入MP4视频
     content: `
 # Blog Post Title 1
 
@@ -151,32 +148,29 @@ Conclude your technical discussion here.
   }
 };
 
-// 渲染单行内容，支持GIF和VIDEO标记
 function renderLine(line: string, index: number) {
-  // 检查是否是GIF标记: [GIF:/path/to/image.gif]
   const gifMatch = line.match(/^\[GIF:(.+)\]$/);
   if (gifMatch) {
     const gifPath = gifMatch[1];
     return (
       <div key={index} style={{ margin: '20px 0', textAlign: 'center' }}>
-        <img 
-          src={gifPath} 
-          alt="GIF Animation" 
-          style={{ maxWidth: '100%', height: 'auto', border: '1px solid rgb(200 200 200)' }}
+        <img
+          src={gifPath}
+          alt="GIF Animation"
+          style={{ maxWidth: '100%', height: 'auto', border: '1px solid var(--border)', borderRadius: '6px' }}
         />
       </div>
     );
   }
 
-  // 检查是否是VIDEO标记: [VIDEO:/path/to/video.mp4]
   const videoMatch = line.match(/^\[VIDEO:(.+)\]$/);
   if (videoMatch) {
     const videoPath = videoMatch[1];
     return (
       <div key={index} style={{ margin: '20px 0' }}>
-        <video 
-          controls 
-          style={{ width: '100%', maxWidth: '800px', height: 'auto', border: '1px solid rgb(200 200 200)' }}
+        <video
+          controls
+          style={{ width: '100%', maxWidth: '800px', height: 'auto', border: '1px solid var(--border)', borderRadius: '6px' }}
         >
           <source src={videoPath} type="video/mp4" />
           Your browser does not support the video tag.
@@ -185,32 +179,31 @@ function renderLine(line: string, index: number) {
     );
   }
 
-  // 普通文本渲染
   if (line.startsWith('# ')) {
     return (
-      <h2 key={index} style={{ fontSize: '24px', fontWeight: '400', marginTop: '24px', marginBottom: '12px' }}>
+      <h2 key={index} style={{ marginTop: '28px', marginBottom: '12px' }}>
         {line.replace('# ', '')}
       </h2>
     );
   } else if (line.startsWith('## ')) {
     return (
-      <h3 key={index} style={{ fontSize: '18px', fontWeight: '400', marginTop: '20px', marginBottom: '12px' }}>
+      <h3 key={index} style={{ marginTop: '24px', marginBottom: '10px' }}>
         {line.replace('## ', '')}
       </h3>
     );
   } else if (line.startsWith('### ')) {
     return (
-      <h4 key={index} style={{ fontSize: '14px', fontWeight: '400', marginTop: '16px', marginBottom: '8px' }}>
+      <h4 key={index} style={{ fontSize: '16px', marginTop: '18px', marginBottom: '8px' }}>
         {line.replace('### ', '')}
       </h4>
     );
   } else if (line === '---') {
-    return <hr key={index} style={{ borderTop: '1px solid rgb(200 200 200)', margin: '24px 0' }} />;
+    return <hr key={index} style={{ border: 'none', borderTop: '1px solid var(--border)', margin: '28px 0' }} />;
   } else if (line.trim() === '') {
-    return <p key={index} style={{ marginBottom: '12px' }}>&nbsp;</p>;
+    return null;
   } else {
     return (
-      <p key={index} style={{ marginBottom: '12px' }}>
+      <p key={index} style={{ marginBottom: '14px' }}>
         {line}
       </p>
     );
@@ -225,36 +218,31 @@ export default function BlogPost() {
   }
 
   const postId = params?.id;
-  const post = blogPostsData[postId];
+  const post = postId ? blogPostsData[postId] : undefined;
 
   if (!post) {
     return (
       <div className="container" style={{ paddingTop: '64px', paddingBottom: '64px' }}>
-        <h1 style={{ fontSize: '32px', fontWeight: '400', marginBottom: '24px' }}>Post not found</h1>
-        <Link href="/blog">
-          <span style={{ color: 'rgb(59 130 246)', cursor: 'pointer', fontSize: '14px' }}>
-            Back to Blog
-          </span>
+        <h1 style={{ marginBottom: '18px' }}>Post not found</h1>
+        <Link href="/blog" style={{ fontSize: '15px', fontWeight: 500 }}>
+          ← Back to Blog
         </Link>
       </div>
     );
   }
 
   return (
-    <div className="container" style={{ paddingTop: '64px', paddingBottom: '64px', maxWidth: '800px' }}>
-      {/* Back Link */}
-      <Link href="/blog">
-        <span style={{ color: 'rgb(59 130 246)', cursor: 'pointer', fontSize: '12px', marginBottom: '32px', display: 'inline-block' }}>
-          ← Back to Blog
-        </span>
+    <div className="container" style={{ paddingTop: '56px', paddingBottom: '64px' }}>
+      <Link
+        href="/blog"
+        style={{ fontSize: '14px', fontWeight: 500, marginBottom: '28px', display: 'inline-block' }}
+      >
+        ← Back to Blog
       </Link>
 
-      {/* Post Header */}
-      <article>
-        <h1 style={{ fontSize: '32px', fontWeight: '400', marginBottom: '12px' }}>
-          {post.title}
-        </h1>
-        <p style={{ fontSize: '12px', color: 'rgb(100 100 100)', marginBottom: '16px' }}>
+      <article style={{ maxWidth: '68ch' }}>
+        <h1 style={{ margin: '0 0 10px' }}>{post.title}</h1>
+        <p className="mono-meta" style={{ marginBottom: '20px' }}>
           {new Date(post.date).toLocaleDateString('en-US', {
             year: 'numeric',
             month: 'long',
@@ -262,43 +250,17 @@ export default function BlogPost() {
           })}
         </p>
 
-        {/* Paper Button */}
-        <a 
+        <a
           href={post.paperLink}
           target="_blank"
           rel="noopener noreferrer"
-          style={{ 
-            display: 'inline-flex',
-            alignItems: 'center',
-            gap: '6px',
-            padding: '6px 12px',
-            border: '1px solid rgb(0 0 0)',
-            borderRadius: '2px',
-            backgroundColor: 'transparent',
-            color: 'rgb(0 0 0)',
-            textDecoration: 'none',
-            fontSize: '12px',
-            fontWeight: '400',
-            cursor: 'pointer',
-            transition: 'all 0.2s',
-            marginBottom: '32px'
-          }}
-          onMouseEnter={(e) => {
-            e.currentTarget.style.backgroundColor = 'rgb(0 0 0)';
-            e.currentTarget.style.color = 'rgb(255 255 255)';
-          }}
-          onMouseLeave={(e) => {
-            e.currentTarget.style.backgroundColor = 'transparent';
-            e.currentTarget.style.color = 'rgb(0 0 0)';
-          }}
+          className="action-btn action-btn-sm"
+          style={{ marginBottom: '32px' }}
         >
-          {/* Paper icon (📄) */}
-          <span>📄</span>
           Paper
         </a>
 
-        {/* Post Content */}
-        <div style={{ fontSize: '14px', lineHeight: '1.8', color: 'rgb(0 0 0)' }}>
+        <div>
           {post.content.split('\n').map((line: string, index: number) => renderLine(line, index))}
         </div>
       </article>
